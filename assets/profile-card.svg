@@ -40,7 +40,7 @@
         font-family: 
         'Inter',
         'Segoe UI',
-        'Helvetica Neua',
+        'Helvetica Neue',
         Arial, sans-serif
         ;
       }
@@ -55,7 +55,8 @@
     height="300"
     rx="24"
     fill="#FFFFFF"
-    stroke="#E5E7EB"
+    stroke="#DFE1E5"
+    filter="url(#shadow)"
   />
 
   <!-- 돋보기 아이콘 -->
