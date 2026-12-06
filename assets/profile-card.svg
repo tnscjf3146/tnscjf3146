@@ -212,4 +212,96 @@
       stroke-linejoin="round"
     />
   </g>
+
+  <!-- 정보상자 -->
+  <rect
+    x="860"
+    y="36"
+    width="280"
+    height="244"
+    rx="16"
+    fill="#FFFFFF"
+    stroke="#DADCE0"
+  />
+
+  <!-- 프로필 원 -->
+  <circle
+    cx="916"
+    cy="92"
+    r="34"
+    fill="#E8F0FE"
+  />
+
+  <!--
+    원 안 글자
+    나중에 ts로 모듈화 할때 사진넣어도 될듯
+  -->
+  <text
+    x="916"
+    y="103"
+    text-anchor="middle"
+    class="ko"
+    font-size="30"
+    font-weight="800"
+    fill="#1A73E8"
+  >
+    황
+  </text>
+
+  <!-- 프로필 이름 -->
+  <text
+    x="964"
+    y="88"
+    class="ko"
+    font-size="22"
+    font-weight="700"
+    fill="#202124"
+  >
+    황순철
+  </text>
+
+  <!-- 이름 아래 텍스트 -->
+  <text
+    x="964"
+    y="112"
+    class="en"
+    font-size="14"
+    font-weight="500"
+    fill="#70757A"
+  >
+    Junior Developer
+  </text>
+  
+  <line
+    x1="880"
+    y1="146"
+    x2="1124"
+    y2="146"
+    stroke="#EBEBEB"
+  />
+  <g
+    class="ko"
+    font-size="14"
+    fill="#202124"
+  >
+    <!--
+      정보
+      y += 24 간격
+      text 테그 복붙
+    -->
+    <text
+        x="880"
+        y="176"
+    >
+    
+      <tspan
+        font-weight="700"
+      >
+        생년월일
+      </tspan>
+      1999.02.19
+    </text>
+    
+  </g>
+    
 </svg>
