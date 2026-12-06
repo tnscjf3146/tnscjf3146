@@ -1,6 +1,6 @@
 <svg
   xmlns="http://www.w3.org/2000/svg"
-  viewBox="0 0 1200 320"
+  viewBox="0 0 1200 306"
   role="img"
 >
   <title>
@@ -47,13 +47,25 @@
     </style>
   </defs>
 
-  <!-- 검색창 -->
+  <!-- 카드바탕 -->
   <rect
     x="10"
     y="10"
     width="1180" 
-    height="300"
+    height="286"
     rx="24"
+    fill="#FFFFFF"
+    stroke="#DFE1E5"
+    filter="url(#shadow)"
+  />
+
+  <!-- 검색창 -->
+  <rect
+    x="56"
+    y="36"
+    width="760"
+    height="54"
+    rx="27"
     fill="#FFFFFF"
     stroke="#DFE1E5"
     filter="url(#shadow)"
@@ -147,4 +159,57 @@
   >
     꾸준히 배우고 성장하는 개발자 입니다.
   </text>
+
+  <!-- 
+    이력 리스트
+    하나씩 늘릴때마다 svg의 viewBox 수정
+    rect의 height 수정
+
+    g 테그 transform 2번째 변수에 +=64 해서 복붙
+    한줄마다 64씩 늘림
+  -->
+  <g
+    transform="translate(0, 218)"
+  >
+    <line
+      x1="56"
+      y1="0"
+      x2="816"
+      y2="0"
+      stroke="#DADCE0"
+    />
+
+    <!-- 이력 제목 -->
+    <text
+      x="56"
+      y="28"
+      class="ko"
+      font-size="18"
+      font-weight="500"
+      fill="#202124"
+    >
+      삼성 청년 SW 아카데미
+    </text>
+
+    <!-- 설명 -->
+    <text
+      x="56"
+      y="50"
+      class="ko"
+      font-size="13"
+      font-weight="500"
+      fill="#4D5156"
+    >
+      2026.01 ~
+    </text>
+
+    <polyline
+      points="800,24 808,32 800,40"
+      fill="none"
+      stroke="#70757A"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
 </svg>
