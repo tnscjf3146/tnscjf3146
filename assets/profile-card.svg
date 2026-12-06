@@ -1,0 +1,149 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 320"
+  role="img"
+>
+  <title>
+    프로필
+  </title>
+  
+  <!-- 도구 -->
+  <defs>
+
+    <!-- 그림자 필터 -->
+    <filter
+      id="shadow"
+      x="-5%"
+      y="-30%"
+      width="110%"
+      height="180%"
+    >
+      <feDropShadow
+        dx="0"
+        dy="2"
+        stdDeviation="4"
+        flood-color="#202124"
+        flood-opacity="0.14"
+      />
+    </filter>
+
+    <!-- 글꼴 -->
+    <style>
+      .ko {
+        font-family: 
+        'Pretendard',
+        'Apple SD Gothic Neo',
+        'Noto Sans KR',
+        sans-serif;
+      }
+      .en {
+        font-family: 
+        'Inter',
+        'Segoe UI',
+        'Helvetica Neua',
+        Arial, sans-serif
+        ;
+      }
+    </style>
+  </defs>
+
+  <!-- 검색창 -->
+  <rect
+    x="10"
+    y="10"
+    width="1180" 
+    height="300"
+    rx="24"
+    fill="#FFFFFF"
+    stroke="#E5E7EB"
+  />
+
+  <!-- 돋보기 아이콘 -->
+  <g
+    fill="none"
+    stroke="#9AA0A6"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  >
+    <circle
+      cx="88"
+      cy="62"
+      r="8"
+    />
+    <line
+      x1="94"
+      y1="68"
+      x2="101"
+      y2="75"
+    />
+  </g>
+
+  <!-- 검색어 -->
+  <text
+    x="118"
+    y="70"
+    class="ko"
+    font-size="20"
+    font-weight="500"
+    fill="#202124"
+  >
+    황순철
+  </text>
+
+  <!-- 사이트 아이콘 -->
+  <circle
+    cx="70"
+    cy="128"
+    r="13"
+    fill="#24292F"
+  />
+
+  <!-- 사이트 문자 -->
+  <text
+    x="70"
+    y="133"
+    text-anchor="middle"
+    class="en"
+    font-size="12"
+    font-weight="800"
+    fill="#FFFFFF"
+  >
+    G
+  </text>
+
+  <!-- 사이트 주소 -->
+  <text
+    x="94"
+    y="133"
+    class="en"
+    font-size="14"
+    font-weight="500"
+    fill="#4D5156"
+  >
+    github.com > tnscjf3146
+  </text>
+
+  <!-- 사이트 링크 텍스트 -->
+  <text
+    x="56"
+    y="172"
+    class="ko"
+    font-size="26"
+    font-weight="500"
+    fill="#681DA8"
+  >
+    황순철 - 주니어 개발자 Github
+  </text>
+
+  <!-- 사이트 소재목 텍스트 -->
+  <text
+    x="56"
+    y="204"
+    class="ko"
+    font-size="16"
+    font-weight="500"
+    fill="#4D5156"
+  >
+    꾸준히 배우고 성장하는 개발자 입니다.
+  </text>
+</svg>
